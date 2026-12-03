@@ -11,6 +11,7 @@ nav:
 {% include section.html %}
 
 <ul class="news-list">
+  <li><strong>2026-12-03</strong> <a href="{% link _posts/2026-12-03-article-69.md %}">赖氨酸配精氨酸，比例错了会喂大肿瘤</a></li>
   <li><strong>2026-12-03</strong> <a href="{% link _posts/2026-12-03-article-67.md %}">J Control Release ｜ 一针替代 14 天给药：环状 mRNA 让视网膜自己合成 NAD+</a></li>
   <li><strong>2026-12-03</strong> <a href="{% link _posts/2026-12-03-article-66.md %}">Advanced Science ｜ 脂肪会分泌“产热刹车”：NMI 通过 TLR4/IRF3 压制棕色脂肪</a></li>
   <li><strong>2025-12-23</strong> <a href="{% link _posts/2025-12-23-article-63.md %}">Advanced Science 中山大学王巧平教授等团队揭示肥胖新机制——MTCH2通过抑制自噬阻碍脂肪产热</a></li>
