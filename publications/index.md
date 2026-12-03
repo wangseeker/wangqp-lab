@@ -8,11 +8,11 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-book-open" %}研究成果
 
-课题组累计发表论文 **50 余篇**，其中以第一或通讯作者（含共同）发表 **25 篇**；获授权及实审专利 **5 项**，Google Scholar 引用 **4579** 次。研究覆盖肥胖、味觉、衰老、解毒药物与代谢性疾病。
+课题组累计发表论文 **58 篇**，其中以第一或通讯作者（含共同）**主导 34 篇**、合作 24 篇；获授权及实审专利 **5 项**，Google Scholar 引用 **4579** 次。研究覆盖肥胖、味觉、衰老、解毒药物与代谢性疾病。
 
 <div class="stat-row">
-  <div class="stat"><strong>50+</strong><span>已发表论文</span></div>
-  <div class="stat"><strong>25</strong><span>第一/通讯作者</span></div>
+  <div class="stat"><strong>58</strong><span>已发表论文</span></div>
+  <div class="stat"><strong>34</strong><span>第一/通讯作者</span></div>
   <div class="stat"><strong>5</strong><span>授权及实审专利</span></div>
   <div class="stat"><strong>4579</strong><span>Google Scholar 引用</span></div>
 </div>
