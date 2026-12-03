@@ -114,3 +114,44 @@ git push origin master        # 推送到 Gitee
 - **不确定改对没有**：先复制原文件备份（如 `index.md.bak`），改坏了就删掉改坏的文件、把备份改回原名
 - **格式错误**：Markdown 用 `#` 标题、`-` 列表、`**加粗**`、`[文字](链接)`，照现有文件的样子改即可
 - **问 AI**：把要改的内容告诉 AI（比如"把邮箱改成 xxx"），让 AI 直接帮你改，改完跑 `./preview.sh` 确认
+
+---
+
+## 六、官网（dpcms）与本仓库的双站同步
+
+官方站点与自建站是**同一批内容的两处发布**，改动必须两站同时落地。
+
+### 站点信息
+
+| 项目 | 值 |
+|---|---|
+| 后台入口 | https://dpcms.sysu.edu.cn/wangqp-prod/zh-hans/user/login |
+| 平台 | 戴文站群 2.0（Drupal 10），CAS/NetID 登录 |
+| 前台 | https://dpcms.sysu.edu.cn/wangqp-prod/zh-hans |
+| 同站别名 | https://yxysz.sysu.edu.cn/wangqpgroup/zh-hans （同一实例） |
+
+### 内容对照
+
+| 官网 | 本仓库 |
+|---|---|
+| 新闻 node--article（alias `/article/NN`） | `_posts/YYYY-MM-DD-article-NN.md` |
+| 成果页 node--page（alias `/scientific achievements`） | `publications/index.md` |
+| 团队页 node--page（alias `/team`） | `team/index.md` + `_members/` |
+| 研究方向页 | `research/index.md`、`research/*` |
+
+### 同步流程
+
+1. 先改仓库（仓库是内容真源），本地 `bundle exec jekyll build` 确认能构建
+2. 在官网后台做同内容发布
+3. 官网文章发布后，`_posts` 的 `source` 字段指向官网 `article/NN`
+4. 同步更新 `index.md` 与 `news/index.md` 的「最新动态」列表
+5. commit → push（`main` 分支自动构建并部署到 GitHub Pages）
+
+### 已踩过的坑（2026-12 记录）
+
+- **JSON:API 只读**：`PATCH /jsonapi/node/...` 返回 405「only read operations」，无法用 API 写入，只能走后台表单
+- **新建文章必须勾选 promote + sticky**：不勾则不进「最新动态」列表（表单里是 checkbox，不勾就不提交）
+- **新闻归类**：`category[]` = 115（最新动态）、`department[]` = 114（Latest News）
+- **成果页条目样式**：`<li>` + 作者（通讯作者 `<u><strong>` 加粗下划线）+ 标题 `#3498db` + 期刊 `#d35400` + 卷期页 DOI
+- **正文格式**：页面用 `full_html`，新闻用 `basic_html`
+- 登录页样式有个迁移残留 bug：资源路径拼成 `/wangqp-prod/wangqp-prod/...`，只影响一个 CSS，不影响使用
