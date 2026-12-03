@@ -39,7 +39,6 @@ nav:
 ### 代表性论文（第一/通讯作者）
 
 <div class="pub-list" markdown="1">
-Li S, Li A, Liu Z, Zhao X, Wang G, Deng Y, **Wang QP**. Glutamine enhances sucrose taste through a gut microbiota-gut-brain axis in Drosophila. Life Sci. 2024;339:122415. doi: 10.1016/j.lfs.2024.122415.
 Deng Y, Liang H, Wan AH, Liu C, Yan S, Li J, Xiao M, Zhou Q, Liu R, Zhang Z, Zhang H, Cheng H, Fu C, Yao Q, Fang J, Neumann S, Wang QP, Huang J, Wang Z, Wan G. Dual-system engineered bacteria and dendritic cells enable precise intratumoral IL-12 delivery and potent antitumor immunity. Cell Rep Med. 2026;7:102801.（IF:14.0，中科院医学1区Top，*共同通讯）
 
 Li TT, Zhao XY, Zhang M, Weng ZF, Guo XR, Liu YF, Wang QP, Liang HH. NMI Regulates Adipose Adaptive Thermogenesis Through TLR4/IRF3 Signaling to Promote Obesity. Adv Sci. 2026;e75921.（IF:14.1，中科院综合1区Top，*共同通讯）
@@ -56,6 +55,7 @@ Zhang RX, Li AQ, Zhao XY, Wang B, Yang ZC, Liu ZY, Ji C, Shi YC, Neely GG, Wang 
 
 Zhao XY, Zhao BC, Li HL, Liu Y, Wang B, Li AQ, Zeng TS, Hui HX, Sun J, Cikes D, Gheldof N, Hager J, Mi JX, Laybutt DR, Deng YY, Shi YC*, Neely GG*, Wang QP*. MTCH2 Suppresses Thermogenesis by Regulating Autophagy in Adipose Tissue. Adv Sci. 2025 Mar 7:e2416598. doi: 10.1002/advs.202416598.（IF:14.1，中科院综合1区Top，*最后通讯）
 
+Li S, Li A, Liu Z, Zhao X, Wang G, Deng Y, **Wang QP**. Glutamine enhances sucrose taste through a gut microbiota-gut-brain axis in Drosophila. Life Sci. 2024;339:122415. doi: 10.1016/j.lfs.2024.122415.
 Wang B, Xu Y, Wan AH, Wan G*, Wang QP* Integrating Genome-Wide CRISPR Screens and In Silico Drug Profiling for Targeted Antidote Development. Nat Protoc 2024 May 30. doi: 10.1038/s41596-024-00995-z（IF:18.4，中科院生物2区Top，*最后通讯）
 
 Zhao XY, Wang JQ, Neely GG, Shi YC, Wang QP*. Natural compounds as obesity pharmacotherapies. Phytother Res. 2023 Dec 11. doi: 10.1002/ptr.8083
