@@ -27,7 +27,7 @@ permalink: /en/contact/
 
 ## Address
 
-**English:** Room East-319, Medical Building, Shenzhen Campus of Sun Yat-sen University, Guangming, Shenzhen 518017, China
+**English:** Room East-319, Medical Building, Shenzhen Campus of Sun Yat-sen University, Guangming, Shenzhen 518107, China
 
 **中文：** 广东省深圳市光明区公常路 66 号 中山大学深圳校区医学园东 1-319 室
 
